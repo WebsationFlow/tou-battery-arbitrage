@@ -1,0 +1,14 @@
+# Utility TOU Holidays — update annually
+# One date per line, YYYY-MM-DD format
+# These dates are treated as off-peak (no peak pricing)
+# Example: SRP (Arizona) holidays for 2026
+2026-01-01
+2026-01-19
+2026-02-16
+2026-05-25
+2026-07-03
+2026-09-07
+2026-11-11
+2026-11-26
+2026-12-25
+# 2027 — add before Jan 1

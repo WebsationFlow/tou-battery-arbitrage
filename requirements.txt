@@ -1,0 +1,6 @@
+# TOU Battery Arbitrage Controller — Python dependencies
+# Only needed if using Anker Solix for real-time SOC telemetry
+
+anker-solix-api>=2.0.0
+python-dotenv>=1.0.0
+aiohttp>=3.9.0
